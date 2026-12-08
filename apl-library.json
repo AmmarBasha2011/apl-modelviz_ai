@@ -1,0 +1,20 @@
+{
+  "name": "modelviz_ai",
+  "package": "modelviz-ai",
+  "version": "1.0.0",
+  "title": "مكتبة modelviz_ai — مكتبة modelviz للغة APL للغة APL",
+  "description": "مكتبة modelviz للغة APL. كلمات عربية للغة APL تلف حزمة modelviz.",
+  "entry": "modelviz_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "modelviz-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "modelviz_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-modelviz_ai"
+}
